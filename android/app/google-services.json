@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405252259186",
+    "project_id": "flexora-9e0ea",
+    "storage_bucket": "flexora-9e0ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405252259186:android:77218d585c79021d72b1eb",
+        "android_client_info": {
+          "package_name": "com.flexora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4uPp36RpnE1nRuZFpsKX9lsyOuQdcAEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
